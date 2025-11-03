@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/melvingulick/Desktop/ENGG 1410 lab06",
+      "program": "/Users/melvingulick/Desktop/ENGG 1410 lab06/build/Debug/outDebug"
+    }
+  ]
+}
